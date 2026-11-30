@@ -2479,8 +2479,9 @@ a:hover { color: #F55F31; }
 }
 
 .nod-btn--night:hover:not(:disabled) {
-  background: var(--nod-night-900);
-  border-color: var(--nod-night-900);
+  background: var(--nod-red);
+  border-color: var(--nod-red);
+  color: var(--nod-white-fade);
 }
 
 .nod-btn:disabled {
@@ -4886,10 +4887,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible, .nod-checkbox__
   font-style: normal;
   color: var(--navy);
 }
-.index-travail__repos .index-travail__invite::before {
-  content: "←"; margin-right: 0.5em;
-  font-family: var(--font-sans); color: var(--red);
-}
+
 /* Au repos, le contact reste en retrait : discret, l'orange seulement au survol. */
 .index-travail__repos .index-travail__lien { color: var(--text-muted); font-weight: 400; border-bottom-color: var(--line); }
 .index-travail__repos .index-travail__lien:hover,
@@ -4903,3 +4901,53 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible, .nod-checkbox__
 
 /* Fiche d'un projet fermé : présente dans la page, jamais affichée. */
 .index-travail__fiche--mobile[hidden] { display: none !important; }
+
+/* Travail sans numéros ni pastilles : le nom du projet suffit, les filtres et les
+   métiers se lisent comme du texte. */
+.index-travail__bouton { grid-template-columns: minmax(0, 1fr) 28px; }
+.index-travail__item .index-travail__fiche { padding-left: 0; }
+.index-travail__filtres { gap: var(--space-2) var(--space-6); }
+.index-travail__filtres .nod-tag {
+  padding: 0 0 2px; border: 0; border-bottom: 1px solid transparent; border-radius: 0;
+  background: none; color: var(--text-muted);
+}
+.index-travail__filtres .nod-tag:hover { background: none; color: var(--navy); }
+.index-travail__filtres .nod-tag.is-selected { background: none; color: var(--red); border-bottom-color: currentColor; }
+.index-travail__tags { gap: 0; }
+.index-travail__tags li { padding: 0; border: 0; border-radius: 0; }
+.index-travail__tags li.is-metier { border: 0; }
+.index-travail__tags li + li::before { content: "·"; margin: 0 0.5em; color: var(--text-subtle); font-weight: 400; }
+
+/* FAQ : la réponse prend toute la largeur de la question, sans retour à la ligne forcé. */
+.faq__a { max-width: none; }
+/* « Voir tout le travail » : sans flèche, il se lit comme un lien souligné. */
+.cartes__note a {
+  font-family: var(--font-sans); font-style: normal; font-weight: 500; font-size: 1rem;
+  color: var(--red); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px;
+}
+.cartes__note a:hover { color: var(--navy); }
+
+/* Accueil : sous les projets, deux liens côte à côte, sans bloc d'appel séparé. */
+.cartes__note { display: flex; justify-content: center; flex-wrap: wrap; gap: var(--space-3) var(--space-10); }
+
+/* Titre tapé au clavier (Contact) : chaque lettre apparaît à son tour, un curseur la suit,
+   puis clignote quatre fois à la fin du titre avant de disparaître. */
+.tape__c { opacity: 0; position: relative; animation: tape-montre 1ms linear var(--d) forwards; }
+.tape__c::after {
+  content: ""; position: absolute; right: -0.04em; top: 0.12em; bottom: 0.06em; width: 0.06em;
+  background: currentColor; opacity: 0; animation: tape-passe 55ms step-end var(--d);
+}
+.tape__curseur {
+  display: inline-block; width: 0.06em; height: 0.85em; margin-left: 0.06em; vertical-align: -0.05em;
+  background: currentColor; opacity: 0; animation: tape-clignote 1s step-end var(--d) 4;
+}
+@keyframes tape-montre { to { opacity: 1; } }
+@keyframes tape-passe { 0% { opacity: 1; } }
+@keyframes tape-clignote { 0% { opacity: 1; } 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .tape__c { opacity: 1; animation: none; }
+  .tape__c::after, .tape__curseur { display: none; }
+}
+
+/* Le titre tapé tient sur une ligne sur ordinateur. */
+.page-head__title.tape { max-width: none; text-wrap: wrap; }

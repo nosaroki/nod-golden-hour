@@ -157,7 +157,6 @@ export default function Estimation() {
   const lancementVisible = toutVoir || toutConfier || besoins.includes('lancer');
   const rendreGroupe = (g: (typeof GROUPES)[number]) => (
                 <section className="est-groupe" key={g.id} aria-labelledby={`est-${g.id}`}>
-                  <p className="est-groupe__repere">{t(g.repereFr, g.repereEn)}</p>
                   <h2 className="est-groupe__titre" id={`est-${g.id}`}>{t(g.fr, g.en)}</h2>
                   <p className="est-groupe__intro">{t(g.introFr, g.introEn)}</p>
                   {g.sous.map((s, i) => (
@@ -203,7 +202,6 @@ export default function Estimation() {
         <div className="page-head__veil" />
         <div className="page-head__foot" />
         <div className="page-head__body">
-          <Eyebrow tone="light">{t('Estimation', 'Estimate')}</Eyebrow>
           <h1 className="page-head__title">{t('Une première idée du budget.', 'A first idea of the budget.')}</h1>
           <p className="page-head__lede">
             {t(
@@ -218,7 +216,6 @@ export default function Estimation() {
         <div className="est__grille">
           <div className="est__choix">
             <section className="est-groupe est-besoin" aria-labelledby="est-besoin-titre">
-              <p className="est-groupe__repere">{t('Pour commencer', 'To begin')}</p>
               <h2 className="est-groupe__titre" id="est-besoin-titre">{t('De quoi as-tu besoin ?', 'What do you need?')}</h2>
               <p className="est-groupe__intro">
                 {t(
@@ -246,7 +243,6 @@ export default function Estimation() {
 
             {lancementVisible ? (
             <section className="est-groupe est-tout" id="est-tout" aria-labelledby="est-tout-titre">
-              <p className="est-groupe__repere">{t('Tout confier', 'Hand it all over')}</p>
               <h2 className="est-groupe__titre" id="est-tout-titre">{t('Tu veux tout confier ?', 'Want to hand it all over?')}</h2>
               <p className="est-groupe__intro">{t('Le lancement complet, en deux formats.', 'The full launch, in two formats.')}</p>
               <ul className="est-liste">
@@ -375,7 +371,7 @@ export default function Estimation() {
                 ) : null}
                 <button type="submit" className="nod-btn nod-btn--primary est-resume__envoyer" disabled={vide || etat === 'envoi'}>
                   {etat === 'envoi' ? t('Envoi…', 'Sending…') : t('Recevoir mon estimation', 'Get my estimate')}
-                  {etat !== 'envoi' ? <Icon name="arrow-right" size={18} /> : null}
+                  
                 </button>
               </form>
             )}

@@ -10,7 +10,6 @@ export default function MentionsLegales() {
       <NodNav />
       <main className="legal-nod">
         <header className="legal-nod__head">
-          <Eyebrow>Informations légales</Eyebrow>
           <h1 className="legal-nod__title">Mentions légales</h1>
         </header>
 

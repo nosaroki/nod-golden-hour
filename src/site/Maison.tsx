@@ -76,12 +76,11 @@ export default function Maison() {
         <div className="page-head__veil" />
         <div className="page-head__foot" />
         <div className="page-head__body">
-          <Eyebrow tone="light">{t('Une seule main', 'One single hand')}</Eyebrow>
           <h1 className="page-head__title page-head__title--une-ligne">
             {t('Une maison qui fait exister les projets.', 'A house that brings projects to life.')}
           </h1>
           <p className="page-head__lede">
-            {t("De l'idée floue au projet qui existe vraiment.", 'From a blurry idea to a project that truly exists.')}
+            {t("Je t'accompagne de l'idée encore floue jusqu'au projet que tu peux enfin montrer.", 'I take you from a still blurry idea to a project you can finally show.')}
           </p>
         </div>
       </section>
@@ -101,7 +100,7 @@ export default function Maison() {
 
           <div className="principe-raisons">
             <div className="principe-raison">
-              <h2 className="principe-raison__h">{t('Le doute.', 'Doubt.')}</h2>
+              <h2 className="principe-raison__h">{t('Le doute qui empêche de se lancer', 'The doubt that stops you from starting')}</h2>
               <TexteRevele
                 className="principe-raison__p"
                 texte={t(
@@ -111,7 +110,7 @@ export default function Maison() {
               />
             </div>
             <div className="principe-raison">
-              <h2 className="principe-raison__h">{t("Le manque d'accompagnement.", 'The lack of support.')}</h2>
+              <h2 className="principe-raison__h">{t('Personne pour te suivre du début à la fin', 'No one to see you through from start to finish')}</h2>
               <TexteRevele
                 className="principe-raison__p"
                 texte={t(
@@ -122,13 +121,11 @@ export default function Maison() {
             </div>
           </div>
 
-          <p className="principe-pull">{t('NOD répond aux deux.', 'NOD answers both.')}</p>
-
           <TexteRevele
             className="home-manifesto__text"
             texte={t(
-              "Une seule personne prend ton idée là où elle n'est encore qu'une pensée. Elle la mène jusqu'au jour où elle existe pour de vrai.",
-              'One person takes your idea while it is still only a thought and carries it to the day it exists for real.',
+              "NOD répond à ces deux problèmes : une seule personne prend ton idée quand elle n'est encore qu'une pensée et la porte jusqu'au jour où tu peux la montrer.",
+              'NOD answers both: one person takes your idea while it is still only a thought and carries it to the day you can show it.',
             )}
           />
         </div>
@@ -141,7 +138,6 @@ export default function Maison() {
           <div className="mz-domaines">
             {domaines.map((domaine, index) => (
               <div className="mz-domaines__col" key={domaine.fr}>
-                <span className="mz__num">{String(index + 1).padStart(2, '0')}</span>
                 <h3 className="mz-domaines__titre">{t(domaine.fr, domaine.en)}</h3>
                 <ul className="mz-domaines__liste">
                   {(language === 'fr' ? domaine.frL : domaine.enL).map((point) => (
@@ -173,7 +169,7 @@ export default function Maison() {
       {/* ---------- Qui ---------- */}
       <section id="qui" className="mz-qui mz-qui--orange">
         <div className="mz-qui__texte">
-          <h2 className="mz__titre">{t('Qui\u00a0?', 'Who?')}</h2>
+          <h2 className="mz__titre">{t('Qui porte NOD', 'Who is behind NOD')}</h2>
           <p className="mz-qui__accroche">{t('Nnéna, enchantée\u00a0!', 'Nnéna, nice to meet you!')}</p>
           <TexteRevele
             className="mz-qui__p"
@@ -198,7 +194,7 @@ export default function Maison() {
           />
           <p>
             <Link to="/contact" className="nod-btn nod-btn--night">
-              {t('Entrer en contact', 'Get in touch')} <Icon name="arrow-right" size={18} />
+              {t('Entrer en contact', 'Get in touch')}
             </Link>
           </p>
         </div>
@@ -225,7 +221,7 @@ export default function Maison() {
             {t('Une idée, même floue, suffit pour commencer.', 'An idea, even a blurry one, is enough to start.')}
           </p>
           <Link to="/contact" className="nod-btn nod-btn--night">
-            {t('Parler de ton projet', 'Talk about your project')} <Icon name="arrow-right" size={18} />
+            {t('Parler de ton projet', 'Talk about your project')}
           </Link>
         </div>
       </section>

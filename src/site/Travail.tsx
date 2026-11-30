@@ -43,7 +43,6 @@ export default function Travail() {
         <div className="page-head__veil" />
         <div className="page-head__foot" />
         <div className="page-head__body">
-          <Eyebrow tone="light">{t('Stratégie, identité, développement web, contenu, édition', 'Strategy, identity, web development, content, publishing')}</Eyebrow>
           <h1 className="page-head__title page-head__title--deux-lignes">
             <span className="titre-bloc">{t('Ils avaient de la suite dans les idées.', 'They had ideas and saw them through.')}</span>{' '}
             <span className="titre-bloc">{t('NOD les a fait naître.', 'NOD brought them to life.')}</span>
@@ -90,7 +89,6 @@ export default function Travail() {
                       setOuvert(estOuvert ? null : projet.id);
                     }}
                   >
-                    <span className="index-travail__n">{String(index + 1).padStart(2, '0')}</span>
                     <span>
                       <span className="index-travail__nom">{projet.titre}</span>
                       <span className="index-travail__sous">{projet.sousTitre}</span>
@@ -199,7 +197,7 @@ function Contact({ t }: { t: (fr: string, en: string) => string }) {
     <p className="index-travail__contact">
       <span>{t('Un projet en tête ?', 'Have a project in mind?')}</span>
       <Link to="/contact" className="index-travail__lien">
-        {t('Travaillons ensemble', "Let's work together")} <Icon name="arrow-right" size={18} />
+        {t('Travaillons ensemble', "Let's work together")}
       </Link>
     </p>
   );

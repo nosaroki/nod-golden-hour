@@ -20,7 +20,7 @@ export const PAGES: Record<string, { titre: string; description: string }> = {
   },
   '/contact': {
     titre: 'Contact · NOD Consulting',
-    description: "Un projet en tête ? Écris-moi. Une idée suffit pour lancer la conversation.",
+    description: "On travaille sur quoi aujourd'hui ? Une idée suffit pour lancer la conversation.",
   },
   '/mentions-legales': { titre: 'Mentions légales · NOD Consulting', description: 'Mentions légales du site nod-consulting.com.' },
   '/confidentialite': { titre: 'Confidentialité · NOD Consulting', description: 'Politique de confidentialité du site nod-consulting.com.' },

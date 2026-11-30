@@ -33,7 +33,7 @@ export default function NotFound() {
             </p>
             <div className="page-hero__actions">
               <Link to="/" className="nod-btn nod-btn--inverse nod-btn--lg">
-                {t("Retour à l'accueil", 'Back to home')} <Icon name="arrow-right" size={20} />
+                {t("Retour à l'accueil", 'Back to home')}
               </Link>
               <Link to="/travail" className="nod-btn nod-btn--on-image nod-btn--lg">
                 {t('Voir le travail', 'See the work')}

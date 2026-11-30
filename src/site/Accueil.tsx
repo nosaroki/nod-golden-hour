@@ -45,7 +45,6 @@ export default function Accueil() {
         <div className="page-hero__veil" />
         <div className="page-hero__foot" />
         <div className="page-hero__body">
-          <Eyebrow tone="light">{t('Une maison créative. Une seule main.', 'A creative house. One single hand.')}</Eyebrow>
           <h1 className="page-hero__title">
             {t('NOD fait ', 'NOD brings ')}
             <span className="grad-word">{t('exister', 'to life')}</span>
@@ -62,7 +61,7 @@ export default function Accueil() {
           </p>
           <div className="page-hero__actions">
             <Link to="/travail" className="nod-btn nod-btn--inverse nod-btn--lg">
-              {t('Voir le travail', 'See the work')} <Icon name="arrow-right" size={20} />
+              {t('Voir le travail', 'See the work')}
             </Link>
             <Link to="/contact" className="nod-btn nod-btn--on-image nod-btn--lg">
               {t('Présente ton projet', 'Tell me about your project')}
@@ -76,7 +75,6 @@ export default function Accueil() {
         <div className="home-manifesto__image" />
         <div className="home-manifesto__veil" />
         <div className="home-manifesto__body">
-          <Eyebrow tone="light">{t('La maison', 'The house')}</Eyebrow>
           <p className="home-manifesto__lead">
             {t('Une seule main, du brief au lancement.', 'One single hand, from brief to launch.')}
             <br />
@@ -94,7 +92,7 @@ export default function Accueil() {
             )}
           </p>
           <p className="home-manifesto__text">
-            <Link to="/la-maison" className="nod-link-light">{t('Entrer dans la maison', 'Discover the house')} &rarr;</Link>
+            <Link to="/la-maison" className="nod-link-light">{t('Entrer dans la maison', 'Discover the house')}</Link>
           </p>
         </div>
       </section>
@@ -102,14 +100,12 @@ export default function Accueil() {
       {/* ---------- Ce que fait NOD ---------- */}
       <section className="home-summary">
         <div className="home-summary__body">
-          <div className="home-summary__head">
-            <Eyebrow>{t('Ce que fait NOD', 'What NOD does')}</Eyebrow>
-          </div>
 
           <p className="home-summary__intro">
-            {t('Trois façons de travailler ensemble.', 'Three ways to work together.')}
-            <br />
-            {t('Chacune se prend seule ou se combine.', 'Each one works on its own or combined.')}
+            {t(
+              "Tu peux me confier l'une de ces missions ou les combiner, selon ce dont ton projet a besoin.",
+              'You can hand me one of these missions or combine them, depending on what your project needs.',
+            )}
           </p>
 
           <ul className="home-summary__list">
@@ -143,22 +139,12 @@ export default function Accueil() {
         <ProjetsCartes />
 
         <p className="cartes__note">
-          <Link to="/travail">{t('Voir tout le travail', 'See all the work')} &rarr;</Link>
+          <Link to="/travail">{t('Voir tout le travail', 'See all the work')}</Link>
+          <Link to="/contact">{t('Décrire mon projet', 'Describe my project')}</Link>
         </p>
       </section>
 
       {/* ---------- L'appel ---------- */}
-      <div className="home-golden-block nod-grain">
-        <section className="home-cta">
-          <div className="home-cta__body">
-            <h2 className="home-cta__title">{t("Qu'est-ce qu'on crée aujourd'hui ?", 'What are we creating today?')}</h2>
-            <Link to="/contact" className="nod-btn nod-btn--night nod-btn--lg">
-              {t('Décrire mon projet', 'Describe my project')} <Icon name="arrow-right" size={20} />
-            </Link>
-          </div>
-        </section>
-      </div>
-
       <NodFooter />
     </>
   );

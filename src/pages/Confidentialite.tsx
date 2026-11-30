@@ -10,7 +10,6 @@ export default function Confidentialite() {
       <NodNav />
       <main className="legal-nod">
         <header className="legal-nod__head">
-          <Eyebrow>Tes données</Eyebrow>
           <h1 className="legal-nod__title">Politique de confidentialité</h1>
         </header>
 

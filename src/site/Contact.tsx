@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import NodNav from '@/components/NodNav';
 import NodFooter from '@/components/NodFooter';
 import { Checkbox, Eyebrow, Icon, Input, url, vars } from '@/components/nod';
+import TitreTape from '@/components/TitreTape';
 import { useLanguage } from '@/contexts/LanguageContext';
 /* Image d'en-tête servie depuis public/img : index.html la précharge avant le reste. */
 const gradientFold = '/img/gradient-fold-yellow.webp';
@@ -148,11 +149,11 @@ export default function Contact() {
 
         {etape !== 'recu' ? (
           <div className="page-head__body contact-head__depart">
-            <Eyebrow tone="light">{t('Premier échange', 'Get in touch')}</Eyebrow>
-            <h1 className="page-head__title">
-              <span className="titre-bloc">{t('Un projet en tête ?', 'A project in mind?')}</span>{' '}
-              <span className="titre-bloc">{t('Écris-moi.', "Let's talk.")}</span>
-            </h1>
+            <TitreTape
+              key={language}
+              className="page-head__title"
+              texte={t("On travaille sur quoi aujourd'hui\u00a0?", 'What are we working on today?')}
+            />
             <p className="page-head__lede">
               {t(
                 "Pas besoin d'un projet déjà ficelé. Une idée suffit pour lancer la conversation.",
@@ -161,7 +162,7 @@ export default function Contact() {
             </p>
             <p className="contact-head__estimer">
               <Link to="/a-la-carte" className="nod-link-light">
-                {t('Estimer mon projet', 'Estimate my project')} &rarr;
+                {t('Estimer mon projet', 'Estimate my project')}
               </Link>
             </p>
           </div>
@@ -178,7 +179,7 @@ export default function Contact() {
             </p>
             <div className="page-hero__actions">
               <Link to="/travail" className="nod-btn nod-btn--inverse nod-btn--lg">
-                {t('Voir le travail', 'See the work')} <Icon name="arrow-right" size={20} />
+                {t('Voir le travail', 'See the work')}
               </Link>
               <Link to="/" className="nod-btn nod-btn--on-image nod-btn--lg">
                 {t("Retour à l'accueil", 'Back to home')}
@@ -259,7 +260,7 @@ export default function Contact() {
             <div className="contact__actions">
               <button type="submit" className="nod-btn nod-btn--primary nod-btn--lg" disabled={envoi}>
                 {envoi ? t('Envoi en cours…', 'Sending…') : t('Envoyer', 'Send')}
-                {!envoi ? <Icon name="arrow-right" size={20} /> : null}
+                
               </button>
               <span className="contact__rgpd">
                 {t('Tes données servent uniquement à te répondre.', 'Your data is only used to reply to you.')}
@@ -272,8 +273,7 @@ export default function Contact() {
       {/* ---------- FAQ : les objections qui empêchent d'écrire ---------- */}
       <section className={'faq' + (etape === 'sortie' ? ' is-sortie' : '')}>
         <div className="faq__head">
-          <Eyebrow>FAQ</Eyebrow>
-          <h2 className="faq__title">{t('Les questions qu’on me pose avant d’écrire.', 'The questions people ask before writing.')}</h2>
+          <h2 className="faq__title">{t("Les questions qu'on me pose avant d'écrire.", 'The questions people ask before writing.')}</h2>
         </div>
         <div className="faq__list">
           {faq.map((item, index) => {
