@@ -5,8 +5,8 @@ import unmatched from '@/assets/unmatched-fiche.webp';
 import unmatchedCarte from '@/assets/unmatched-carte.webp';
 import drugsImg from '@/assets/drugs.webp';
 import mangroveImg from '@/assets/mangrove.webp';
-import odaImg from '@/assets/oda.webp';
-import odaCarte from '@/assets/oda-carte.webp';
+import arcanaImg from '@/assets/maison-arcana.webp';
+import arcanaCarte from '@/assets/maison-arcana-carte.webp';
 import drugsCarte from '@/assets/drugs-carte.webp';
 import contenusImg from '@/assets/contenus.webp';
 /* La vidéo vit dans public/video : elle passe par le petit script Cloudflare
@@ -123,15 +123,15 @@ export const projets: Projet[] = [
     en: {"titre": "Wellness marketplace", "sousTitre": "Bilingual platform", "kicker": "Custom platform", "besoin": "Connecting wellness practitioners and their clients, in person, at home or by video.", "texte": "Full design and development of the platform, bilingual in French and English: multi-practitioner booking, secure online payment with commission, built-in video calls, synced calendars, automated emails, admin area. From the database to the checkout.", "role": "Design and development, from specification to launch", "metiers": ["Web development", "Product design"], "tags": ["Booking", "Online payment", "Video calls", "Bilingual"]},
   },
   {
-    id: 'oda', famille: 'sites', titre: 'ODA', sousTitre: 'Tarot & astrologie',
-    kicker: 'Projet maison', image: odaImg, carte: odaCarte,
-    besoin: "Donner corps à une idée maison : une plateforme de tarot et d'astrologie.",
-    texte: "NOD l'a imaginée, dessinée puis développée de bout en bout : tirages, thème astral, astrocartographie, plusieurs langues.",
+    id: 'maison-arcana', famille: 'sites', titre: 'Maison Arcana', sousTitre: 'Tarot & astrologie',
+    kicker: 'Projet maison', image: arcanaImg, carte: arcanaCarte,
+    besoin: "Rendre le tarot et l'astrologie accessibles à tout le monde, avec des mots clairs, en français comme en anglais.",
+    texte: "NOD l'a imaginée, nommée, dessinée puis développée de bout en bout : horoscope du jour sur une roue des signes, tirages de tarot interprétés, thème astral, astrocartographie, compatibilité, fiches des douze signes et des 78 cartes, horoscope personnel envoyé chaque matin par mail.",
     role: 'Concept, identité, développement',
     metiers: ['Stratégie', 'Identité', 'Développement web'],
-    tags: ['Plateforme', 'Multilingue'],
-    en: {"sousTitre": "Tarot & astrology", "kicker": "In-house project", "besoin": "Giving shape to an in-house idea: a tarot and astrology platform.", "texte": "NOD imagined, designed and developed it end to end: readings, birth chart, astrocartography, several languages.", "role": "Concept, identity, development", "metiers": ["Strategy", "Identity", "Web development"], "tags": ["Platform", "Multilingual"]},
-    lien: 'https://oracledesarcanes.com', lienLabel: VOIR_SITE,
+    tags: ['Plateforme', 'Bilingue'],
+    en: {"sousTitre": "Tarot & astrology", "kicker": "In-house project", "besoin": "Making tarot and astrology accessible to everyone, in clear words, in French and in English.", "texte": "NOD imagined, named, designed and developed it end to end: a daily horoscope on a zodiac wheel, interpreted tarot readings, birth chart, astrocartography, compatibility, pages for the twelve signs and the 78 cards, a personal horoscope sent every morning by email.", "role": "Concept, identity, development", "metiers": ["Strategy", "Identity", "Web development"], "tags": ["Platform", "Bilingual"]},
+    lien: 'https://themaisonarcana.com', lienLabel: VOIR_SITE,
   },
   {
     id: 'contenus', famille: 'contenu', titre: 'Contenus pour les réseaux', sousTitre: 'Vidéo, carrousels, audit',
